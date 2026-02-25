@@ -1,0 +1,51 @@
+{
+  "name": "dummymsg-async-lsp",
+  "displayName": "dummymsg_async LSP Helper",
+  "description": "VS Code extension that runs a Python LSP server providing diagnostics for dummymsg_async usage.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:python"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "dummymsgAsyncLsp.restartServer",
+        "title": "dummymsg_async: Restart Language Server"
+      }
+    ],
+    "configuration": {
+      "title": "dummymsg_async LSP",
+      "properties": {
+        "dummymsgAsyncLsp.pythonPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the Python interpreter used to launch the dummymsg_async language server. If empty, uses 'python' on Windows and 'python3' on macOS/Linux."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "dependencies": {
+    "vscode-languageclient": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.5"
+  },
+  "files": [
+    "dist",
+    "server"
+  ]
+}

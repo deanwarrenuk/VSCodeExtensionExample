@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vscode-test/
+*.vsix
+
+# Python
+server/.venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,30 @@
+*
+
+# --- project root ---
+!.gitignore
+!README.md
+
+# --- library ---
+!lib/
+!lib/dummymsg_async.py
+!lib/example.py
+
+# --- extension source ---
+!vscode/
+!vscode/extension/
+!vscode/extension/package.json
+!vscode/extension/package-lock.json
+!vscode/extension/tsconfig.json
+!vscode/extension/.gitignore
+!vscode/extension/README.md
+
+!vscode/extension/src/
+!vscode/extension/src/extension.ts
+
+!vscode/extension/.vscode/
+!vscode/extension/.vscode/launch.json
+!vscode/extension/.vscode/tasks.json
+
+!vscode/extension/server/
+!vscode/extension/server/server.py
+!vscode/extension/server/requirements.txt
